@@ -20,13 +20,13 @@ Each module has its own `notebooks/` folder for guided lessons and an `exercises
 
 | # | Module | Status |
 |---|--------|--------|
-| 01 | [Claude Code in Action](01-claude-code-in-action/) | ✅ Completed |
-| 02 | [Web API](02-web-api/) | 🔄 In Progress |
-| 03 | [Prompt Engineering](03-prompt-engineering/) | ⬜ Upcoming |
-| 04 | [Tool Use](04-tool-use/) | ⬜ Upcoming |
-| 05 | [Multimodal](05-multimodal/) | ⬜ Upcoming |
-| 06 | [MCP Basics](06-mcp-basics/) | ⬜ Upcoming |
-| 07 | [Advanced MCP](07-advanced-mcp/) | ⬜ Upcoming |
+| 01 | [Claude Code in Action](01-claude-code-in-action/) 
+| 02 | [Web API](02-web-api/) 
+| 03 | [Prompt Engineering](03-prompt-engineering/)
+| 04 | [Tool Use](04-tool-use/) 
+| 05 | [Multimodal](05-multimodal/) 
+| 06 | [MCP Basics](06-mcp-basics/) 
+| 07 | [Advanced MCP](07-advanced-mcp/) 
 
 ## Setup Instructions
 
