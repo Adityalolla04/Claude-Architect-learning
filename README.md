@@ -18,8 +18,8 @@ Each module has its own `notebooks/` folder for guided lessons and an `exercises
 
 ## Module List
 
-| # | Module | Status |
-|---|--------|--------|
+| # | Module |
+|---|--------|
 | 01 | [Claude Code in Action](01-claude-code-in-action/) 
 | 02 | [Web API](02-web-api/) 
 | 03 | [Prompt Engineering](03-prompt-engineering/)
